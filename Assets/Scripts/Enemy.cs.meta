@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1e6eb886f2aae704886511775385dab3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - armorClangSound: {fileID: 8300000, guid: 18e245ee3ceee6b47844852b56b1b7c8, type: 3}
+  - sliceSound: {fileID: 8300000, guid: 722f1096c9660f04bb17b4440ea8da49, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
